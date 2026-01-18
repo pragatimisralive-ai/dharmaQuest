@@ -1,0 +1,28 @@
+Server running on port 3001
+User connected: HOQ8eTlGn00COBj-AAAB
+User connected: HL9GGfCLHrNfKoBQAAAE
+User connected: SxTg_j-_oPvdcB7KAAAF
+Room TQKVM created by ewre with 5 questions
+User disconnected: SxTg_j-_oPvdcB7KAAAF
+User connected: 1TZJUXsf67pa_y8bAAAH
+Room W9A00 created by fefef with 5 questions
+dww joined room W9A00
+User disconnected: HL9GGfCLHrNfKoBQAAAE
+User disconnected: 1TZJUXsf67pa_y8bAAAH
+/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:24
+    return ((withNativeArrayBuffer && (obj instanceof ArrayBuffer || isView(obj))) ||
+                                           ^
+
+RangeError: Maximum call stack size exceeded
+    at [Symbol.hasInstance] (<anonymous>)
+    at isBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:24:44)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:40:9)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+    at hasBinary (/Users/prafullmisra/.gemini/antigravity/scratch/mythology-quiz/server/node_modules/socket.io-parser/build/cjs/is-binary.js:49:63)
+
+Node.js v22.14.0
